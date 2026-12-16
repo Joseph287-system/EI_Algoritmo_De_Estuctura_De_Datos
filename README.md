@@ -181,6 +181,7 @@ Propuesta aplicada: Sistema inteligente de recomendación de productos para un n
 
 El sistema analizará la disponibilidad del producto, su demanda y su nivel de ventas para recomendar una acción.
 7.1. Funcionamiento del árbol de decisión
+
 INICIO: Analizar producto
 
 ¿Tiene suficiente stock?
@@ -199,12 +200,27 @@ Recomendar reabastecimiento.
 
 7.2. Relación con la inteligencia artificial básica
 El árbol de decisión representa un modelo básico de clasificación utilizado en inteligencia artificial. Su funcionamiento consiste en evaluar condiciones y seguir diferentes caminos hasta obtener un resultado.
-
 En nuestro sistema, permite analizar la información de los productos y generar recomendaciones automáticas para facilitar la toma de decisiones.
+
 7.3. Decisión que produce el sistema
 - Si el producto tiene suficiente stock y alta demanda: recomienda mantener o aumentar el inventario.
 - Si tiene suficiente stock y baja demanda: recomienda controlar las compras.
 - Si tiene stock insuficiente: recomienda realizar un nuevo pedido.
 
+  ACTIVIDAD 8. Integración final y sustentación
+8.1. Integración del sistema
+El proyecto debe integrar las estructuras de datos desarrolladas durante el curso:
+Estructura	Aplicación en el sistema
+Arreglos	Almacenar productos.
+Listas enlazadas	Registrar productos dinámicamente.
+Pilas (LIFO)	Controlar el historial de operaciones.
+Colas (FIFO)	Administrar pedidos pendientes.
+Recursividad	Recorrer estructuras de datos.
+Grafos	Representar conexiones o rutas.
+Árboles	Generar recomendaciones.
+IA básica	Apoyar decisiones automáticas.
 
+8.3. Conclusión
+El desarrollo del proyecto integrador permitió aplicar los conocimientos adquiridos durante el curso de Estructuras de Datos. Mediante la implementación de estructuras estáticas y dinámicas, pilas, colas, recursividad, grafos y árboles, se construyó una solución orientada a resolver un problema real.
 
+Asimismo, la incorporación de un árbol de decisión permitió demostrar cómo la inteligencia artificial básica puede contribuir a la clasificación de información y a la toma de decisiones. Finalmente, el proyecto permitió comprender la importancia de seleccionar estructuras adecuadas para optimizar el rendimiento y el consumo de recursos.
