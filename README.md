@@ -131,6 +131,7 @@ Esto significa que la última acción registrada será la primera en retirarse d
 Para nuestro ejemplo utilizaremos los siguientes valores:
 
 Código	Acción administrativa
+
 10	Registrar proveedor
 
 20	Actualizar proveedor
@@ -139,9 +140,13 @@ Código	Acción administrativa
 
  
 Operaciones implementadas
+
 •	PUSH: permite agregar una nueva acción a la pila.
+
 •	POP: permite retirar la última acción registrada.
+
 •	MOSTRAR: permite visualizar las acciones almacenadas.
+
 •	TOPE: indica la posición del último elemento ingresado.
 
 <img width="496" height="601" alt="image" src="https://github.com/user-attachments/assets/bc32f726-6665-4917-8d49-dd420de2ba49" />
