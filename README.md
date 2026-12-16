@@ -132,7 +132,9 @@ Para nuestro ejemplo utilizaremos los siguientes valores:
 
 Código	Acción administrativa
 10	Registrar proveedor
+
 20	Actualizar proveedor
+
 30	Aprobar orden de compra
 
  
@@ -159,9 +161,13 @@ Para nuestro ejemplo utilizaremos los siguientes valores:
 
 Operaciones implementadas
 •	ENCOLAR: permite agregar un documento al final de la cola.
+
 •	DESENCOLAR: permite retirar el primer documento de la cola.
+
 •	MOSTRAR: permite visualizar los documentos pendientes.
+
 •	FRENTE: indica la posición del primer documento pendiente.
+
 •	REAR: indica la posición del último documento registrado
 
 <img width="372" height="425" alt="image" src="https://github.com/user-attachments/assets/07eea0a8-29be-46b3-b24b-d050514a8486" />
@@ -171,7 +177,8 @@ Operaciones implementadas
 ## 4.2 . ¿Por qué utilizamos una estructura y no la otra?
 La selección depende de las necesidades de cada escenario.
 En el historial administrativo utilizamos una pila LIFO porque necesitamos retirar primero la última acción registrada. Si utilizáramos una cola FIFO, se retiraría primero la acción más antigua y no se respetaría el orden inverso.
-En cambio, para la impresión de documentos utilizamos una cola FIFO porque necesitamos procesar los documentos según su orden de llegada. Si utilizáramos una pila LIFO, el último documento enviado sería el primero en imprimirse.
+
+En cambio, para la impresión de documentos utilizamos una cola FIFO porque necesitamos procesar los documentos según su orden de llegada. 
 Por lo tanto, cada estructura cumple una función específica dentro de su respectivo escenario.
 
 ACTIVIDAD 7. Árbol o decisión basada en IA básica
