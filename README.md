@@ -99,6 +99,9 @@ Ejemplo: eliminamos a Ana.
 El programa identifica el nodo que contiene su nombre y actualiza las referencias para que el nodo anterior apunte al siguiente.
 En el caso de eliminar al primer estudiante, se actualiza directamente la variable cabeza
 
+<img width="502" height="696" alt="image" src="https://github.com/user-attachments/assets/913fcdc3-1221-4c2d-b66c-64e68d92a2b7" />
+
+
 ##### 3.7 Justificación 
 Se eligió una lista enlazada simple porque permite administrar los registros de estudiantes sin establecer una cantidad fija de elementos.
 Cada estudiante se almacena en un nodo que contiene su nombre, su nota y una referencia al siguiente nodo.
