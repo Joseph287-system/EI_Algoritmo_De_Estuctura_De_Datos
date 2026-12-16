@@ -56,11 +56,54 @@ Implementadas en el paquete `com.smartdelivery.estaticas` dentro del proyecto de
 | **Matriz** | Promedio general / Menor tiempo directo | $O(n^2)$ | $O(1)$ | Recorre las $n \times n$ celdas de la matriz. |
 
 
-##  ESTRUCTURAS LINEALES DINÁMICAS  (ACTIVIDAD 3).
+## 3.  ESTRUCTURAS LINEALES DINÁMICAS  (ACTIVIDAD 3).
 3.1. Planteamiento del problema
 En una institución educativa se necesita desarrollar un pequeño sistema que permita registrar y administrar las notas de los estudiantes.
 El sistema debe permitir agregar nuevos estudiantes, consultar sus notas, modificarlas y eliminar registros cuando sea necesario.
 Para resolver este problema utilizaremos una lista enlazada simple, debido a que la cantidad de estudiantes registrados puede aumentar o disminuir durante la ejecución del programa.
 
+ejecución del programa.
+Ana	15
+Luis	18
+Carlos	14
+maria	17
+
+
+3.2Inserción de estudiantes
+Permite agregar un nuevo estudiante al final de la lista.
+Ejemplo: registramos a Ana, Luis, Carlos y María.
+
+
+3.3 Recorrido de la lista
+Permite mostrar todos los estudiantes registrados.
+El programa comienza desde cabeza y utiliza un ciclo while para visitar cada nodo.
+
+3.4 Búsqueda de estudiantes
+Permite encontrar un estudiante utilizando su nombre.
+Ejemplo: buscamos a Luis.
+El programa comienza desde el primer nodo y compara los nombres uno por uno.
+Cuando encuentra a Luis, muestra su información y termina la búsqueda.
+
+
+
+3.5  Modificación de notas
+Permite actualizar la nota de un estudiante existente.
+Ejemplo:
+•	Nombre: Carlos.
+•	Nota anterior: 14.
+•	Nueva nota: 19.
+El programa busca a Carlos y modifica directamente el valor almacenado en su nodo.
+
+3.6 Eliminación de estudiantes
+Permite retirar un estudiante de la lista.
+Ejemplo: eliminamos a Ana.
+El programa identifica el nodo que contiene su nombre y actualiza las referencias para que el nodo anterior apunte al siguiente.
+En el caso de eliminar al primer estudiante, se actualiza directamente la variable cabeza
+
+3.7 Justificación 
+Se eligió una lista enlazada simple porque permite administrar los registros de estudiantes sin establecer una cantidad fija de elementos.
+Cada estudiante se almacena en un nodo que contiene su nombre, su nota y una referencia al siguiente nodo.
+Esta estructura permite realizar las operaciones de inserción, recorrido, búsqueda, modificación y eliminación de manera dinámica.
+Además, se adapta al problema planteado porque la cantidad de estudiantes puede aumentar o disminuir según las necesidades de la institución educativa.
 
 
