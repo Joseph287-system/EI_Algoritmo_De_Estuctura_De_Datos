@@ -70,22 +70,22 @@ Carlos	14
 maria	17
 
 
-# 3.2 Inserción de estudiantes
+#### 3.2 Inserción de estudiantes
 Permite agregar un nuevo estudiante al final de la lista.
 Ejemplo: registramos a Ana, Luis, Carlos y María.
 
 
-# 3.3 Recorrido de la lista
+##### 3.3 Recorrido de la lista
 Permite mostrar todos los estudiantes registrados.
 El programa comienza desde cabeza y utiliza un ciclo while para visitar cada nodo.
 
-# 3.4 Búsqueda de estudiantes
+##### 3.4 Búsqueda de estudiantes
 Permite encontrar un estudiante utilizando su nombre.
 Ejemplo: buscamos a Luis.
 El programa comienza desde el primer nodo y compara los nombres uno por uno.
 Cuando encuentra a Luis, muestra su información y termina la búsqueda.
 
-# 3.5  Modificación de notas
+##### 3.5  Modificación de notas
 Permite actualizar la nota de un estudiante existente.
 Ejemplo:
 •	Nombre: Carlos.
@@ -93,13 +93,13 @@ Ejemplo:
 •	Nueva nota: 19.
 El programa busca a Carlos y modifica directamente el valor almacenado en su nodo.
 
-# 3.6 Eliminación de estudiantes
+#####  3.6 Eliminación de estudiantes
 Permite retirar un estudiante de la lista.
 Ejemplo: eliminamos a Ana.
 El programa identifica el nodo que contiene su nombre y actualiza las referencias para que el nodo anterior apunte al siguiente.
 En el caso de eliminar al primer estudiante, se actualiza directamente la variable cabeza
 
-# 3.7 Justificación 
+##### 3.7 Justificación 
 Se eligió una lista enlazada simple porque permite administrar los registros de estudiantes sin establecer una cantidad fija de elementos.
 Cada estudiante se almacena en un nodo que contiene su nombre, su nota y una referencia al siguiente nodo.
 Esta estructura permite realizar las operaciones de inserción, recorrido, búsqueda, modificación y eliminación de manera dinámica.
@@ -109,12 +109,12 @@ Además, se adapta al problema planteado porque la cantidad de estudiantes puede
 ## 4   Estructuras LIFO y FIFO (Actividad4)
 
 
-# 4.1 LIFO Y FIFO
+#### 4.1 LIFO Y FIFO
 Trabajaremos con dos ejemplos independientes:
 1.	Pila LIFO: historial de acciones administrativas de una empresa.
 2.	Cola FIFO: atención de documentos enviados a una impresora de oficina.
 
-    # Escenario 1: Implementación de la pila LIFO
+    #### Escenario 1: Implementación de la pila LIFO
 
 Situación planteada: historial de acciones administrativas.
 
@@ -141,8 +141,7 @@ Operaciones implementadas
 
 <img width="496" height="601" alt="image" src="https://github.com/user-attachments/assets/bc32f726-6665-4917-8d49-dd420de2ba49" />
 
-
-      #  Escenario 2: Implementación de la cola FIFO
+#### Escenario 2: Implementación de la cola FIFO
 
 Situación planteada: administración de documentos pendientes de impresión.
 En una oficina, diferentes trabajadores envían documentos a una impresora. El sistema necesita organizar estos documentos para que sean procesados respetando el orden en que fueron recibidos.
@@ -166,7 +165,7 @@ Operaciones implementadas
 
 
 
-# 4.2 . ¿Por qué utilizamos una estructura y no la otra?
+## 4.2 . ¿Por qué utilizamos una estructura y no la otra?
 La selección depende de las necesidades de cada escenario.
 En el historial administrativo utilizamos una pila LIFO porque necesitamos retirar primero la última acción registrada. Si utilizáramos una cola FIFO, se retiraría primero la acción más antigua y no se respetaría el orden inverso.
 En cambio, para la impresión de documentos utilizamos una cola FIFO porque necesitamos procesar los documentos según su orden de llegada. Si utilizáramos una pila LIFO, el último documento enviado sería el primero en imprimirse.
