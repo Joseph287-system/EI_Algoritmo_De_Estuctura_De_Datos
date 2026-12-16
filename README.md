@@ -186,7 +186,11 @@ En el historial administrativo utilizamos una pila LIFO porque necesitamos retir
 En cambio, para la impresión de documentos utilizamos una cola FIFO porque necesitamos procesar los documentos según su orden de llegada. 
 Por lo tanto, cada estructura cumple una función específica dentro de su respectivo escenario.
 
+ACTIVIDAD 5: Recursividad y ordenamiento recursivo 
 
+
+
+ACTIVIDAD 6: Grafos y búsqueda 
 
 
 
