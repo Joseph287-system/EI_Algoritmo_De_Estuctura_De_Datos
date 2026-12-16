@@ -54,3 +54,13 @@ Implementadas en el paquete `com.smartdelivery.estaticas` dentro del proyecto de
 | **Matriz** | Registrar / consultar celda `[i][j]` | $O(1)$ | $O(1)$ | Acceso directo por índices de fila y columna. |
 | **Matriz** | Consolidar tiempos de un origen (fila) | $O(n)$ | $O(1)$ | Recorre las $n$ columnas correspondientes al punto de origen. |
 | **Matriz** | Promedio general / Menor tiempo directo | $O(n^2)$ | $O(1)$ | Recorre las $n \times n$ celdas de la matriz. |
+
+
+##  ESTRUCTURAS LINEALES DINÁMICAS  (ACTIVIDAD 3).
+3.1. Planteamiento del problema
+En una institución educativa se necesita desarrollar un pequeño sistema que permita registrar y administrar las notas de los estudiantes.
+El sistema debe permitir agregar nuevos estudiantes, consultar sus notas, modificarlas y eliminar registros cuando sea necesario.
+Para resolver este problema utilizaremos una lista enlazada simple, debido a que la cantidad de estudiantes registrados puede aumentar o disminuir durante la ejecución del programa.
+
+
+
