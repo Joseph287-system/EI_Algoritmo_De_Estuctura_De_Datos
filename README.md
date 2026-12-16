@@ -58,7 +58,7 @@ Implementadas en el paquete `com.smartdelivery.estaticas` dentro del proyecto de
 
 ## 3.  ESTRUCTURAS LINEALES DINÁMICAS  (ACTIVIDAD 3).
 
-# 3.1. Planteamiento del problema
+#### 3.1. Planteamiento del problema
 En una institución educativa se necesita desarrollar un pequeño sistema que permita registrar y administrar las notas de los estudiantes.
 El sistema debe permitir agregar nuevos estudiantes, consultar sus notas, modificarlas y eliminar registros cuando sea necesario.
 Para resolver este problema utilizaremos una lista enlazada simple, debido a que la cantidad de estudiantes registrados puede aumentar o disminuir durante la ejecución del programa.
@@ -185,6 +185,10 @@ En el historial administrativo utilizamos una pila LIFO porque necesitamos retir
 
 En cambio, para la impresión de documentos utilizamos una cola FIFO porque necesitamos procesar los documentos según su orden de llegada. 
 Por lo tanto, cada estructura cumple una función específica dentro de su respectivo escenario.
+
+
+
+
 
 ACTIVIDAD 7. Árbol o decisión basada en IA básica
 Objetivo: Implementar un sistema de decisiones que permita clasificar o recomendar una acción según las características de los datos ingresados.
