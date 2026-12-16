@@ -174,6 +174,37 @@ En el historial administrativo utilizamos una pila LIFO porque necesitamos retir
 En cambio, para la impresión de documentos utilizamos una cola FIFO porque necesitamos procesar los documentos según su orden de llegada. Si utilizáramos una pila LIFO, el último documento enviado sería el primero en imprimirse.
 Por lo tanto, cada estructura cumple una función específica dentro de su respectivo escenario.
 
+ACTIVIDAD 7. Árbol o decisión basada en IA básica
+Objetivo: Implementar un sistema de decisiones que permita clasificar o recomendar una acción según las características de los datos ingresados.
+
+Propuesta aplicada: Sistema inteligente de recomendación de productos para un negocio.
+
+El sistema analizará la disponibilidad del producto, su demanda y su nivel de ventas para recomendar una acción.
+7.1. Funcionamiento del árbol de decisión
+INICIO: Analizar producto
+
+¿Tiene suficiente stock?
+
+SÍ
+¿Tiene alta demanda?
+
+Recomendar mantener o aumentar stock.
+
+NO
+Stock insuficiente
+
+Recomendar reabastecimiento.
+
+
+
+7.2. Relación con la inteligencia artificial básica
+El árbol de decisión representa un modelo básico de clasificación utilizado en inteligencia artificial. Su funcionamiento consiste en evaluar condiciones y seguir diferentes caminos hasta obtener un resultado.
+
+En nuestro sistema, permite analizar la información de los productos y generar recomendaciones automáticas para facilitar la toma de decisiones.
+7.3. Decisión que produce el sistema
+- Si el producto tiene suficiente stock y alta demanda: recomienda mantener o aumentar el inventario.
+- Si tiene suficiente stock y baja demanda: recomienda controlar las compras.
+- Si tiene stock insuficiente: recomienda realizar un nuevo pedido.
 
 
 
