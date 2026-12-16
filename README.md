@@ -186,9 +186,9 @@ En el historial administrativo utilizamos una pila LIFO porque necesitamos retir
 En cambio, para la impresión de documentos utilizamos una cola FIFO porque necesitamos procesar los documentos según su orden de llegada. 
 Por lo tanto, cada estructura cumple una función específica dentro de su respectivo escenario.
 
-Actividad 5 - Recursividad y ordenamiento recursivo
+#### Actividad 5 - Recursividad y ordenamiento recursivo
 
-5.1 Operación recursiva vinculada al problema
+## 5.1 Operación recursiva vinculada al problema
 Problema: calcular el total acumulado de días de espera de las solicitudes pendientes, para medir el atraso del servicio.
 Datos de ejemplo (días de espera): [1, 2, 4, 5, 3]
 Pseudocódigo
@@ -224,7 +224,7 @@ Caso base: i == lista.length (se recorrió todo el arreglo).
 Llamada recursiva: sumaRecursiva(lista, i + 1).
 Utilidad en el problema: obtiene una métrica de atraso total para priorizar la atención.
 
-5.2 Algoritmo recursivo de ordenamiento (Quicksort)
+## 5.2 Algoritmo recursivo de ordenamiento (Quicksort)
 Problema: ordenar las solicitudes por urgencia (ascendente: 1=alta primero) y, ante empate, por días de espera (descendente: más espera primero), para definir el orden de atención.
 Pseudocódigo
 FUNCION Quicksort(lista): LISTA
@@ -304,9 +304,9 @@ Salida ordenada:
 103 (urgencia=3, espera=4)
 
 
-Actividad 6 - Grafos y búsqueda
+#### Actividad 6 - Grafos y búsqueda
 
-6.1 Modelado del problema como grafo
+## 6.1 Modelado del problema como grafo
 Se modela el mapa de oficinas de la Unidad de Servicios Académicos para decidir la derivación de expedientes entre áreas.
 Nodos (vértices): Mesa de Partes, Archivo, Caja, Secretaría Académica, Dirección, Bienestar.
 Aristas: conexiones/derivaciones posibles (grafo no dirigido).
@@ -318,7 +318,7 @@ Secretaría Académica -> [Archivo, Caja, Dirección]
 Dirección            -> [Secretaría Académica, Bienestar]
 Bienestar            -> [Dirección, Archivo]
 
-6.2 BFS (Breadth-First Search) - recorrido en anchura
+## 6.2 BFS (Breadth-First Search) - recorrido en anchura
 Estructura auxiliar: cola (Queue).
 Lógica: visita el nodo inicial, luego sus vecinos, luego los vecinos de los vecinos (por niveles).
 Utilidad: encuentra la ruta con menos derivaciones (menos saltos) en un grafo no ponderado.
@@ -350,7 +350,7 @@ public List<String> bfsRuta(String inicio, String destino) {
     return new ArrayList<>(); // no hay ruta
 }
 
-6.3 DFS (Depth-First Search) - recorrido en profundidad
+## 6.3 DFS (Depth-First Search) - recorrido en profundidad
 Estructura auxiliar: pila implícita de la recursión.
 Lógica: avanza por un camino hasta el fondo antes de retroceder.
 Utilidad: explorar completamente la red de oficinas alcanzable.
@@ -364,7 +364,7 @@ public void dfs(String nodo, Set<String> visitado, List<String> orden) {
     }
 }
 
-6.4 Resultado y utilidad
+## 6.4 Resultado y utilidad
 BFS recorrido (desde Mesa de Partes): Mesa de Partes -> Archivo -> Caja -> Secretaría Académica -> Bienestar -> Dirección.
 DFS recorrido (desde Mesa de Partes): Mesa de Partes -> Archivo -> Secretaría Académica -> Caja -> Dirección -> Bienestar.
 Ruta BFS (menos derivaciones) Mesa de Partes -> Dirección: Mesa de Partes -> Archivo -> Secretaría Académica -> Dirección (3 derivaciones).
