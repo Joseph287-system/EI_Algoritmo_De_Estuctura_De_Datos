@@ -422,3 +422,5 @@ IA básica	Apoyar decisiones automáticas.
 El desarrollo del proyecto integrador permitió aplicar los conocimientos adquiridos durante el curso de Estructuras de Datos. Mediante la implementación de estructuras estáticas y dinámicas, pilas, colas, recursividad, grafos y árboles, se construyó una solución orientada a resolver un problema real.
 
 Asimismo, la incorporación de un árbol de decisión permitió demostrar cómo la inteligencia artificial básica puede contribuir a la clasificación de información y a la toma de decisiones. Finalmente, el proyecto permitió comprender la importancia de seleccionar estructuras adecuadas para optimizar el rendimiento y el consumo de recursos.
+
+Link del video: https://youtu.be/DdxmxW5LT2Q?si=3hJbcbNBsSRUsJkB
