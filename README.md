@@ -423,4 +423,4 @@ El desarrollo del proyecto integrador permitió aplicar los conocimientos adquir
 
 Asimismo, la incorporación de un árbol de decisión permitió demostrar cómo la inteligencia artificial básica puede contribuir a la clasificación de información y a la toma de decisiones. Finalmente, el proyecto permitió comprender la importancia de seleccionar estructuras adecuadas para optimizar el rendimiento y el consumo de recursos.
 
-Link del video: https://youtu.be/DdxmxW5LT2Q?si=3hJbcbNBsSRUsJkB
+Link del video: https://youtu.be/qanAZ0Tvf7g?si=Hp9q1M5qa3UPPOId
